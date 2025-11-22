@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl"
+  version="1.0"
+  class="in-text"
+  demote-non-dropping-particle="never"
+  default-locale="en">
+  <info>
+    <title>Canadian Journal of Cardiology (Custom)</title>
+    <id>http://www.zotero.org/styles/cjc-custom</id>
+    <link href="http://www.zotero.org/styles/vancouver" rel="template"/>
+    <author>Custom Style</author>
+    <category citation-format="numeric"/>
+    <category field="medicine"/>
+    <updated>2024-12-01T00:00:00+00:00</updated>
+  </info>
+
+  <!-- Superscript numeric citations -->
+  <citation collapse="citation-number">
+    <layout vertical-align="sup">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliography layout -->
+  <bibliography et-al-min="7" et-al-use-first="6" entry-spacing="0" line-spacing="1">
+    <sort>
+      <key variable="citation-number"/>
+    </sort>
+    <layout>
+      <!-- Authors: LastName Initials (no punctuation/spaces between initials) -->
+      <names variable="author">
+        <name
+          name-as-sort-order="all"
+          sort-separator=" "
+          initialize-with=""
+          delimiter=", "
+          delimiter-precedes-last="always"/>
+        <substitute>
+          <text variable="title"/>
+        </substitute>
+      </names>
+
+      <!-- Article title -->
+      <text variable="title" prefix=". "/>
+
+      <!-- Journal name abbreviated, capitalized, non-italic -->
+      <text
+        variable="container-title"
+        prefix=". "
+        form="short"
+        text-case="uppercase"
+        font-style="normal"/>
+
+      <!-- Year -->
+      <date variable="issued" prefix=" ">
+        <date-part name="year"/>
+      </date>
+
+      <!-- Volume -->
+      <text variable="volume" prefix="; "/>
+
+      <!-- Issue (with space before parentheses; omit if missing) -->
+      <text variable="issue" prefix=" (" suffix=")"/>
+
+      <!-- Pages or article number -->
+      <group prefix=": ">
+        <text variable="page"/>
+        <text variable="article-number"/>
+      </group>
+
+      <text prefix="."/>
+    </layout>
+  </bibliography>
+</style>
